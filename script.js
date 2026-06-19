@@ -274,19 +274,15 @@ special just for you.
 Your smile has a way of making
 everything feel brighter.
 
-Your kindness,
-your positivity,
+Your kindness,your positivity,
 and the beautiful energy
 you bring wherever you go
 make you truly special.
 
 May this birthday bring you
-endless happiness,
-beautiful memories,
-success,
-love,
-and everything your heart
-dreams of.
+endless happiness,beautiful memories,
+success,love,
+and everything your heartdreams of.
 
 Never stop smiling,
 never stop shining.
@@ -297,7 +293,8 @@ in the world.
 Happy Birthday Once Again ❤️✨
 
 With Warm Wishes 🌹
-`;
+from your's lovingly
+     Kailas `;
 
 const target =
 document.getElementById(
